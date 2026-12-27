@@ -1,6 +1,6 @@
 # Qwen-Image-2.1 Precision Image Editing
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anoopex1/Qwen-Image-2.1-Precision-Image-Editing/blob/36ee646d739e22b26c96b5198c3960be4ac53f96/Qwen_Image_2_1_Precision_Editing.ipynb) ![Model](https://img.shields.io/badge/Diffusion-Qwen--Image--2.1_INT8-7952b3.svg) ![Text Encoder](https://img.shields.io/badge/Text_Encoder-Qwen3--VL_8B_INT8-blue.svg) ![Conditioning](https://img.shields.io/badge/Conditioning-Up_to_10_Reference_Images-blueviolet.svg) ![Acceleration](https://img.shields.io/badge/Acceleration-Triton_+_xFormers-brightgreen.svg)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anoopex1/Qwen-Image-2.1-Precision-Image-Editing/blob/main/Qwen_Image_2_1_Precision_Editing.ipynb) ![Model](https://img.shields.io/badge/Diffusion-Qwen--Image--2.1_INT8-7952b3.svg) ![Text Encoder](https://img.shields.io/badge/Text_Encoder-Qwen3--VL_8B_INT8-blue.svg) ![Conditioning](https://img.shields.io/badge/Conditioning-Up_to_10_Reference_Images-blueviolet.svg) ![Acceleration](https://img.shields.io/badge/Acceleration-Triton_+_xFormers-brightgreen.svg)
 
 An instruction-based multi-reference image editing pipeline built on **Qwen-Image-2.1** (INT8 ConvRot) and **ComfyUI**, designed to run on a Google Colab T4 GPU with a clean web interface and public Pinggy tunnel.
 
